@@ -5,7 +5,7 @@
 
 ## 기술 스택
 
-- **Language**: Python, C++, JavaScript
-- **Web**: HTML, CSS3, FastAPI
+- **Language**: Python, C++
+- **Web**: HTML, CSS3, FastAPI, JavaScript
 - **Data / Test**: SQLite, pytest, GitHub Actions
 - **3D**: Blender
